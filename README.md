@@ -1,30 +1,28 @@
-# Gaurav Bhoite — Data Analyst & BI / MIS Portfolio
+# Gaurav Bhoite — Data Analyst Portfolio
 
-This is a static, GitHub Pages-ready website. The homepage file `index.html` is at the repository root.
+A responsive static portfolio website designed for GitHub Pages.
 
-## Publish with GitHub Pages
+## Files
+- `index.html` — page content
+- `styles.css` — responsive layout and typography
+- `script.js` — mobile navigation, project filters and image lightbox
+- `assets/` — profile photo, resume PDF and privacy-masked Power BI / reconciliation screenshots
 
-1. Create a **public** repository on GitHub, for example `gaurav-bhoite-portfolio`.
-2. Extract this ZIP file on your computer.
-3. Upload **all files and folders inside** `Gaurav_Bhoite_GitHub_Portfolio` to the repository root. Do not upload only the ZIP.
-4. Confirm that `index.html` is visible at the top level beside `styles.css`, `script.js`, and the `assets` folder.
-5. Open the repository's **Settings → Pages**.
-6. Under **Build and deployment**, choose **Deploy from a branch**.
-7. Select branch **main** and folder **/(root)**, then click **Save**.
-8. After deployment completes, GitHub will show the public website URL in the Pages section.
+## Publish / update on GitHub Pages
+1. Extract this ZIP.
+2. Open your existing public repository: `gauravbhoite2708/gaurav-bhoite-portfolio`.
+3. Choose **Add file → Upload files**.
+4. Upload `index.html`, `styles.css`, `script.js`, `README.md`, `.nojekyll`, and the complete `assets` folder from this package.
+5. If GitHub asks whether to replace files with the same names, confirm the replacement.
+6. Commit the upload to the `main` branch.
+7. GitHub Pages should redeploy automatically. Refresh the live page with Ctrl+Shift+R after a few minutes.
 
-## Website files
+Keep `index.html` at the repository root (not inside another folder).
 
-- `index.html` — website page
-- `styles.css` — design and responsive layout
-- `script.js` — navigation, animation and interactive MIS explorer
-- `assets/` — profile image, resume and dashboard preview images
-- `.nojekyll` — prevents unnecessary Jekyll processing
-
-## Public-data and confidentiality note
-
-The website describes the reporting structure and analytical methods represented by the supplied October 2026 Master Excel workbook, September/October 2026 Power BI reports and reconciliation analysis. The original Excel, PBIX and reconciliation source files are intentionally not included.
-
-Dashboard preview images have been irreversibly blurred in this public bundle to reduce exposure of employer financial figures, employee counts, project/site names and other operational details. Please obtain your employer's approval before publishing any work-related project, company name, screenshot, metric or client reference. Do not add original company source files to this public repository.
-
-The website is a static portfolio. Its MIS explorer is an interactive demonstration of reporting areas and source fields; it is not connected to a live ERP, Excel workbook or Power BI service.
+## Content and privacy
+- Contact details: gauravbhoiteb@gmail.com and +91 8830946303.
+- Career history, education, tools and achievement metrics are based on the supplied resume.
+- Dashboard gallery images and reconciliation report pages are based on the supplied screenshots and report. Figures and identifiers are blurred in this public version to reduce disclosure of employer financial, employee, client and site information.
+- Original Excel and PBIX files are not included. Do not upload those source files publicly unless you have explicit authorization.
+- The contact buttons use `mailto:` and `tel:` links. `mailto:` opens the email app configured as the device default; it may be Outlook, Gmail or another client.
+- The portfolio is a static site; the gallery is an interactive image showcase, not a live connection to Power BI or ERP.
