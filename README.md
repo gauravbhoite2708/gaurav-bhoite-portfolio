@@ -1,25 +1,33 @@
-# Gaurav Bhoite — Data Analyst Portfolio
+# Gaurav Bhoite — Data Analyst & BI Consultant Portfolio
 
-A static HTML/CSS/JavaScript portfolio prepared for GitHub Pages.
+## Run locally
+1. Extract the ZIP file.
+2. Open `index.html` in a modern browser. For best results, run a local server:
+   - Python: `python -m http.server 8000`
+   - Visit `http://localhost:8000`
 
-## Publish / update on GitHub Pages
+## Contents
+- Responsive single-page portfolio website
+- Interactive department dashboard showcase (tabs + reporting-period selector)
+- Project filtering (Finance, Operations, MIS & ERP)
+- Professional profile photograph and résumé PDF
+- ERP coordination capability and consulting services
 
-1. Extract the complete ZIP package.
-2. Open the `gaurav-bhoite-portfolio` GitHub repository.
-3. Choose **Add file → Upload files**.
-4. Upload the contents of this folder (not the folder itself): `index.html`, `styles.css`, `script.js`, `.nojekyll`, and the complete `assets` folder.
-5. Replace existing files when prompted and commit the changes to the `main` branch.
-6. In **Settings → Pages**, keep **Deploy from a branch → main → /(root)** selected.
-7. Wait for the Pages deployment to finish, then hard-refresh the public site (Ctrl + F5).
+## Data/privacy note
+The dashboard is a portfolio demonstration inspired by the supplied departmental Power BI screenshots and work context. Chart values are illustrative, anonymized and not connected to a live company system. It intentionally does not publish identifiable company financial values, employee names, vendor details or project-specific confidential information.
 
-Keep the `assets` folder beside `index.html`. The site uses relative paths such as `./assets/hr-dashboard.webp`; uploading only `index.html` will cause missing photos and dashboard previews.
+## Before public launch
+- Review all résumé metrics and confirm they can be publicly stated.
+- Confirm permission before publishing any original company dashboard screenshots or company/client names.
+- Add a custom domain and hosting (GitHub Pages, Netlify or Vercel).
+- Replace illustrative demo data with approved, anonymized sample data if desired.
 
-## Included assets
 
-- Profile portrait and resume PDF
-- Power BI dashboard screenshots for management, HR, finance, procurement, billing, stores, tendering, admin, planning and financial trends
-- Python/Jupyter reconciliation analysis visuals
+## Added in version 3
+- Dedicated Python + Jupyter Notebook reconciliation case study.
+- October 2026 visuals: PO vs billing vs site expense, site-wise cost heatmap, and profitability summary.
+- Click-to-expand image gallery.
+- Profile photo and résumé remain included in `assets/`.
 
-## Public-sharing reminder
-
-The dashboard screenshots are supplied work samples. Before publishing, confirm you are authorized to share employer-related material and remove or anonymize confidential employee, vendor, project and financial information where required.
+## Publishing checklist
+The reconciliation screenshots may contain company/site identifiers and financial values. Obtain approval or anonymize the screenshots before publishing. The dashboard demo is illustrative and does not connect to the supplied PBIX or Excel files. Do not upload raw company PBIX/Master Excel data to a public repository.
