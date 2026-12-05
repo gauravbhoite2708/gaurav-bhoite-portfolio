@@ -1,28 +1,25 @@
 # Gaurav Bhoite — Data Analyst Portfolio
 
-A responsive static portfolio website designed for GitHub Pages.
-
-## Files
-- `index.html` — page content
-- `styles.css` — responsive layout and typography
-- `script.js` — mobile navigation, project filters and image lightbox
-- `assets/` — profile photo, resume PDF and privacy-masked Power BI / reconciliation screenshots
+A static HTML/CSS/JavaScript portfolio prepared for GitHub Pages.
 
 ## Publish / update on GitHub Pages
-1. Extract this ZIP.
-2. Open your existing public repository: `gauravbhoite2708/gaurav-bhoite-portfolio`.
+
+1. Extract the complete ZIP package.
+2. Open the `gaurav-bhoite-portfolio` GitHub repository.
 3. Choose **Add file → Upload files**.
-4. Upload `index.html`, `styles.css`, `script.js`, `README.md`, `.nojekyll`, and the complete `assets` folder from this package.
-5. If GitHub asks whether to replace files with the same names, confirm the replacement.
-6. Commit the upload to the `main` branch.
-7. GitHub Pages should redeploy automatically. Refresh the live page with Ctrl+Shift+R after a few minutes.
+4. Upload the contents of this folder (not the folder itself): `index.html`, `styles.css`, `script.js`, `.nojekyll`, and the complete `assets` folder.
+5. Replace existing files when prompted and commit the changes to the `main` branch.
+6. In **Settings → Pages**, keep **Deploy from a branch → main → /(root)** selected.
+7. Wait for the Pages deployment to finish, then hard-refresh the public site (Ctrl + F5).
 
-Keep `index.html` at the repository root (not inside another folder).
+Keep the `assets` folder beside `index.html`. The site uses relative paths such as `./assets/hr-dashboard.webp`; uploading only `index.html` will cause missing photos and dashboard previews.
 
-## Content and privacy
-- Contact details: gauravbhoiteb@gmail.com and +91 8830946303.
-- Career history, education, tools and achievement metrics are based on the supplied resume.
-- Dashboard gallery images and reconciliation report pages are based on the supplied screenshots and report. Figures and identifiers are blurred in this public version to reduce disclosure of employer financial, employee, client and site information.
-- Original Excel and PBIX files are not included. Do not upload those source files publicly unless you have explicit authorization.
-- The contact buttons use `mailto:` and `tel:` links. `mailto:` opens the email app configured as the device default; it may be Outlook, Gmail or another client.
-- The portfolio is a static site; the gallery is an interactive image showcase, not a live connection to Power BI or ERP.
+## Included assets
+
+- Profile portrait and resume PDF
+- Power BI dashboard screenshots for management, HR, finance, procurement, billing, stores, tendering, admin, planning and financial trends
+- Python/Jupyter reconciliation analysis visuals
+
+## Public-sharing reminder
+
+The dashboard screenshots are supplied work samples. Before publishing, confirm you are authorized to share employer-related material and remove or anonymize confidential employee, vendor, project and financial information where required.
