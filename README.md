@@ -2,9 +2,10 @@
 
 Open `index.html` in a browser to preview. Upload the contents of this folder to the root of the GitHub Pages repository, keeping the `assets` folder alongside `index.html`.
 
-This update includes only the requested fixes:
-- Replaced both profile image references with the bundled `assets/gaurav-bhoite-profile.webp` file and explicit image dimensions.
-- Increased the date text size in the Experience and Education timelines.
-- Updated the Education date labels to `JULY 2022 — JUNE 2024` and `SEP 2019 — APRIL 2022`.
+This revision makes only the requested changes:
+- Uses the newly supplied cropped profile photograph.
+- Adds subtle motion to the business data network, with reduced-motion accessibility support.
+- Presents Experience and Education in separate sections.
 
-All other page content and styling remain as in the supplied Font Update ZIP.
+
+Latest refinements: profile image uses a JPEG with a WebP fallback; Experience/Education date labels are slightly larger; Education dates use the requested month-year format. When publishing, upload `index.html`, `styles.css`, `script.js`, and the complete `assets` folder together to the repository root.
