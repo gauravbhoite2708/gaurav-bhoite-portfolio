@@ -1,178 +1,189 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#08111f" />
-  <meta name="description" content="Gaurav Bhoite — Data Analyst in Finance & Operations, Power BI Developer, MIS and ERP Coordination." />
-  <title>Gaurav Bhoite | Data Analyst & BI Consultant</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gaurav Bhoite — Data Analyst focused on Finance, Operations, Power BI, Python reconciliation, MIS reporting and ERP coordination.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Gaurav Bhoite | Data Analyst · BI & MIS</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="progress" id="progress"></div>
-  <nav class="nav">
-    <a class="brand" href="#home"><span class="brand-mark">GB</span><span>GAURAV<span class="brand-muted">.BHOITE</span></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
-    <div class="nav-links" id="navLinks">
-      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Work</a>
-      <a href="#reconciliation">Python Analysis</a><a href="#journey">Experience</a><a href="#contact" class="nav-cta">Let's Connect ↗</a>
-    </div>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">GB</span><span>GAURAV BHOITE</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav id="nav">
+    <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Work</a>
+    <a href="#python">Python Analysis</a><a href="#experience">Experience</a><a class="nav-cta" href="#contact">Let's connect ↗</a>
   </nav>
+</header>
 
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-grid">
-        <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="pulse"></span> DATA • FINANCE • OPERATIONS</div>
-          <p class="hero-kicker">Hello, I'm</p>
-          <h1>Gaurav<br><span class="gradient-text">Bhoite.</span></h1>
-          <div class="role-line">I turn business data into <span id="typedRole">clear decisions.</span><span class="cursor">|</span></div>
-          <p class="hero-desc">Data Analyst focused on Finance & Operations, building connected MIS systems, management dashboards and practical insights that help teams see the whole business.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#work">Explore my work <span>↘</span></a>
-            <a class="btn btn-ghost" href="#contact">Contact me <span>↗</span></a>
+<main>
+<section class="hero section" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span> DATA · FINANCE · OPERATIONS</div>
+    <h1>Behind every<br>business, there is <em>data.</em><br>Behind every<br>decision, there<br>should be <em>clarity.</em></h1>
+    <p class="hero-lead">I connect financial and operational information, build practical Power BI dashboards, and develop MIS reporting that helps teams understand performance, control costs and make better decisions.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#work">Explore my work ↘</a>
+      <a class="button secondary" href="#contact">Start a conversation ↗</a>
+    </div>
+    <div class="hero-tags"><span>POWER BI</span><span>PYTHON</span><span>FINANCE & OPERATIONS</span><span>MIS REPORTING</span><span>ERP COORDINATION</span></div>
+  </div>
+  <div class="network-panel" aria-label="Illustration showing business departments connected to one management intelligence view">
+    <div class="panel-top"><span>BUSINESS DATA NETWORK</span><span><i></i> CONNECTED VIEW</span></div>
+    <svg class="network-svg" viewBox="0 0 620 560" role="img" aria-label="Finance, purchase, operations, reporting and performance connected to business intelligence">
+      <defs><filter id="glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+      <circle cx="310" cy="285" r="175" class="orbit-line"/><circle cx="310" cy="285" r="132" class="orbit-line faint"/>
+      <g class="network-lines"><path d="M95 105 L310 280 L535 105 M95 105 L115 420 L310 280 M535 105 L500 420 L310 280 M115 420 L330 500 L500 420 M310 280 L330 500" /></g>
+      <g class="network-lines dashed"><path d="M95 105 L500 420 M535 105 L115 420 M95 105 L330 500 M535 105 L330 500"/></g>
+      <circle cx="95" cy="105" r="9" class="node lime" filter="url(#glow)"/><circle cx="535" cy="105" r="9" class="node blue"/>
+      <circle cx="115" cy="420" r="9" class="node blue"/><circle cx="500" cy="420" r="9" class="node blue"/>
+      <circle cx="330" cy="500" r="10" class="node lime" filter="url(#glow)"/><circle cx="310" cy="280" r="13" class="node lime" filter="url(#glow)"/>
+      <circle cx="352" cy="250" r="4" class="node blue"/><circle cx="290" cy="315" r="4" class="node lime"/>
+    </svg>
+    <div class="dept dept-finance">FINANCE</div><div class="dept dept-purchase">PURCHASE</div>
+    <div class="dept dept-operations">OPERATIONS</div><div class="dept dept-reporting">REPORTING</div><div class="dept dept-performance">PERFORMANCE</div>
+    <div class="network-center"><span>ONE CONNECTED VIEW</span><strong>Business<br>intelligence.</strong><small>From scattered data to<br>management clarity.</small></div>
+    <div class="status-card"><small>REPORTING</small><b>↗ Connected</b></div>
+    <div class="flow-card"><small>DATA FLOW</small><b>→ In motion</b></div>
+    <div class="identity-card"><img src="assets/gaurav-profile.webp" alt="Gaurav Bhoite"><div><b>Gaurav Bhoite</b><small>Data Analyst · BI & MIS</small></div></div>
+    <div class="panel-bottom"><span>FIG. 01 — FROM DATA TO DECISIONS</span><span>SCROLL TO EXPLORE ↓</span></div>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="section-kicker">01 / ABOUT</div>
+  <div class="section-heading"><h2>Analytics with a<br>business perspective.</h2><p>I work at the intersection of data, finance and operations — translating everyday business records into clear reporting for teams and management.</p></div>
+  <div class="about-grid">
+    <aside class="profile-card">
+      <div class="profile-photo"><img src="assets/gaurav-profile.webp" alt="Professional portrait of Gaurav Bhoite" loading="lazy"></div>
+      <b>Gaurav Bhoite</b><span>Data Analyst · BI & MIS Consultant</span><small>📍 Pune, India</small>
+      <div class="profile-links"><a href="https://www.linkedin.com/in/gaurav-bhoite-8a20b5250/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/gauravbhoite2708" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+    </aside>
+    <div class="about-content">
+      <p>I’m a Data Analyst focused on Finance & Operations, with hands-on experience in management reporting, financial analysis, site reconciliation, dashboard development and ERP coordination in the construction and infrastructure environment.</p>
+      <p>My work involves bringing information from HR, Accounts, Purchase, Billing, Stores, Administration and project sites into a structured reporting view. I use Power BI, Excel, SQL and Python to organize data, monitor KPIs, identify cost patterns and explain performance in a way that supports business decisions.</p>
+      <p>Alongside my professional role, I am building an independent BI & MIS consulting practice to help growing businesses replace fragmented spreadsheets with reliable dashboards, periodic MIS and connected management reporting.</p>
+      <div class="value-grid">
+        <article><b>Finance & cost analytics</b><span>Site reconciliation, expense trends, budget and variance views.</span></article>
+        <article><b>Management dashboards</b><span>One reporting view across departments and business functions.</span></article>
+        <article><b>ERP & master data</b><span>Data coordination, validation, issue follow-up and reporting flow.</span></article>
+        <article><b>Decision-ready MIS</b><span>Monthly reporting with meaningful KPIs and clear commentary.</span></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section expertise" id="expertise">
+  <div class="section-kicker">02 / EXPERTISE</div>
+  <div class="section-heading"><h2>Connect the data.<br><span class="muted">Understand the business.</span></h2><p>Practical analytics capabilities built around everyday business processes.</p></div>
+  <div class="expertise-grid">
+    <article><span>01</span><h3>Power BI & dashboards</h3><p>Interactive KPI views for management, finance, people, procurement and project operations.</p><small>POWER BI · DAX · POWER QUERY</small></article>
+    <article><span>02</span><h3>Finance & cost analysis</h3><p>Revenue, purchase, direct and indirect expenses, profitability, cash flow and variance analysis.</p><small>FINANCIAL MIS · P&L · COST CONTROL</small></article>
+    <article><span>03</span><h3>Departmental MIS</h3><p>Connecting HR, Accounts, Purchase, Billing, Stores, Planning and Tendering into one reporting structure.</p><small>EXCEL · DATA MODELLING · KPI DESIGN</small></article>
+    <article><span>04</span><h3>Python reconciliation</h3><p>Cleaning, validating and analysing large Excel workbooks with repeatable notebook workflows.</p><small>PYTHON · PANDAS · JUPYTER</small></article>
+    <article><span>05</span><h3>ERP coordination</h3><p>Master-data creation, user coordination, workflow follow-up and ERP reporting support.</p><small>ERP · MDM · PROCESS COORDINATION</small></article>
+    <article><span>06</span><h3>Management reporting</h3><p>Monthly MIS packs, performance summaries and focused insights for business reviews.</p><small>MONTHLY MIS · REPORTING AUTOMATION</small></article>
+  </div>
+</section>
+
+<section class="section work" id="work">
+  <div class="section-kicker">03 / SELECTED WORK</div>
+  <div class="section-heading"><h2>One business.<br><span class="muted">Connected perspectives.</span></h2><p>Examples based on the dashboard types and reporting workflows I have worked on. All figures below are illustrative and are not company records.</p></div>
+  <div class="dashboard-shell">
+    <div class="dash-head"><div><span class="mini-label">MANAGEMENT VIEW</span><h3>Business performance overview</h3></div><label>DEMO PERIOD <select id="periodSelect"><option value="oct">October</option><option value="nov">November</option><option value="dec">December</option></select></label></div>
+    <div class="kpi-grid">
+      <article><span>REVENUE</span><strong id="revenue">₹ 8.4 Cr</strong><small>Monthly billing & receipts view</small></article>
+      <article><span>OPERATING COST</span><strong id="cost">₹ 5.9 Cr</strong><small>Direct + indirect expenses</small></article>
+      <article><span>GROSS MARGIN</span><strong id="margin">29.8%</strong><small>Illustrative performance ratio</small></article>
+      <article><span>ACTIVE PROJECTS</span><strong id="projects">24</strong><small>Project tracking overview</small></article>
+    </div>
+    <div class="dash-content">
+      <div class="chart-card"><div class="chart-title"><div><b>Financial snapshot</b><small>Revenue, purchase and expenses · ₹ Cr</small></div><span>MONTHLY</span></div>
+        <div class="simple-chart" id="simpleChart">
+          <div class="y-labels"><span>10</span><span>7.5</span><span>5</span><span>2.5</span><span>0</span></div>
+          <div class="chart-bars">
+            <div class="bar-group"><div class="bar revenue" style="height:84%"></div><div class="bar purchase" style="height:48%"></div><div class="bar expense" style="height:59%"></div><small>OCT</small></div>
+            <div class="bar-group"><div class="bar revenue" style="height:76%"></div><div class="bar purchase" style="height:44%"></div><div class="bar expense" style="height:53%"></div><small>NOV</small></div>
+            <div class="bar-group"><div class="bar revenue" style="height:91%"></div><div class="bar purchase" style="height:51%"></div><div class="bar expense" style="height:61%"></div><small>DEC</small></div>
           </div>
-          <div class="social-row">
-            <a href="https://www.linkedin.com/in/gaurav-bhoite-8a20b5250/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-            <a href="https://github.com/gauravbhoite2708" target="_blank" rel="noreferrer">GitHub ↗</a>
-            <a href="mailto:gauravbhoiteb@gmail.com">Email ↗</a>
-          </div>
         </div>
-        <div class="hero-visual reveal">
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="profile-frame">
-            <img src="assets/gaurav-profile.jpg" alt="Portrait of Gaurav Bhoite" />
-            <div class="profile-shade"></div>
-            <div class="profile-caption"><span class="status-dot"></span><span>BI & MIS ANALYST</span><small>Pune, India</small></div>
-          </div>
-          <div class="float-card card-top"><span class="float-icon">↗</span><div><b>Business Intelligence</b><small>From raw data to action</small></div></div>
-          <div class="float-card card-bottom"><span class="float-icon cyan">▦</span><div><b>Connected MIS</b><small>One view. Multiple departments.</small></div></div>
-          <div class="hero-index">01 / BUSINESS CLARITY</div>
-        </div>
+        <div class="legend"><span><i class="rev"></i>Revenue</span><span><i class="pur"></i>Purchase</span><span><i class="exp"></i>Expenses</span></div>
       </div>
-      <div class="hero-bottom">
-        <span>SCROLL TO EXPLORE</span><div class="scroll-line"></div><span class="hero-note">ANALYSE · CONNECT · IMPROVE</span>
+      <div class="chart-card dept-card"><div class="chart-title"><div><b>Department reporting coverage</b><small>Connected business functions</small></div></div>
+        <div class="dept-bars"><div><span>Accounts & Finance</span><b> <i style="width:92%"></i></b></div><div><span>Purchase & Stores</span><b><i style="width:82%"></i></b></div><div><span>HR & Admin</span><b><i style="width:74%"></i></b></div><div><span>Billing & Projects</span><b><i style="width:88%"></i></b></div><div><span>Planning & Tendering</span><b><i style="width:66%"></i></b></div></div>
+        <p class="chart-note">A unified view helps management compare performance, spot exceptions and follow up with the right team.</p>
       </div>
-    </section>
+    </div>
+  </div>
+  <div class="project-grid">
+    <article class="project-card"><div class="project-visual finance-visual"><span>FINANCE / POWER BI</span><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div><b>Financial performance</b></div><div class="project-copy"><small>01 · FINANCIAL ANALYTICS</small><h3>Financial Performance Dashboard</h3><p>Monthly revenue, purchase, direct and indirect expenses, gross profit and net profit with entity-level comparison.</p><div class="chips"><span>Power BI</span><span>DAX</span><span>Financial Analysis</span></div></div></article>
+    <article class="project-card"><div class="project-visual ops-visual"><span>OPERATIONS / POWER BI</span><div class="site-lines"><i></i><i></i><i></i><i></i><i></i></div><b>Site performance</b></div><div class="project-copy"><small>02 · PROJECT CONTROL</small><h3>Site-wise Cost & Profitability</h3><p>PO, billing and expense comparison, cost-head distribution, margin analysis and exception identification.</p><div class="chips"><span>Power BI</span><span>Python</span><span>Cost Analysis</span></div></div></article>
+    <article class="project-card"><div class="project-visual store-visual"><span>SUPPLY CHAIN / POWER BI</span><div class="stock-stack"><i></i><i></i><i></i><i></i></div><b>Inventory visibility</b></div><div class="project-copy"><small>03 · PROCUREMENT & STORES</small><h3>Purchase & Store Analytics</h3><p>PO status, MRN completion, pending transactions, material consumption, stock valuation and high-value inventory.</p><div class="chips"><span>Power BI</span><span>Inventory MIS</span><span>Procurement</span></div></div></article>
+    <article class="project-card"><div class="project-visual people-visual"><span>PEOPLE ANALYTICS / POWER BI</span><div class="people-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><b>People & payroll</b></div><div class="project-copy"><small>04 · HR ANALYTICS</small><h3>HR & Payroll Dashboard</h3><p>Headcount, entity-wise CTC, department payroll cost, site-wise salary distribution and payroll-to-sales indicators.</p><div class="chips"><span>Power BI</span><span>HR MIS</span><span>Payroll Analysis</span></div></div></article>
+    <article class="project-card"><div class="project-visual planning-visual"><span>PLANNING / PROJECT CONTROL</span><div class="progress-lines"><i></i><i></i><i></i><i></i></div><b>Project progress</b></div><div class="project-copy"><small>05 · PLANNING & TENDERING</small><h3>Planning & Tendering Overview</h3><p>Planned vs actual progress, progress gap, tender pipeline status and project-level ownership visibility.</p><div class="chips"><span>Power BI</span><span>Project Tracking</span><span>KPI Monitoring</span></div></div></article>
+    <article class="project-card"><div class="project-visual admin-visual"><span>BUSINESS OPERATIONS / MIS</span><div class="admin-grid"><i></i><i></i><i></i><i></i></div><b>Departmental MIS</b></div><div class="project-copy"><small>06 · CENTRAL MANAGEMENT REPORTING</small><h3>Departmental MIS Integration</h3><p>A management-level snapshot bringing key information from multiple departments into one review-ready view.</p><div class="chips"><span>Power BI</span><span>Excel</span><span>Management MIS</span></div></div></article>
+  </div>
+</section>
 
-    <section class="trust-strip">
-      <span>POWER BI</span><i></i><span>PYTHON</span><i></i><span>EXCEL</span><i></i><span>SQL</span><i></i><span>ERP COORDINATION</span><i></i><span>MANAGEMENT MIS</span>
-    </section>
+<section class="section python-section" id="python">
+  <div class="section-kicker">04 / PYTHON ANALYSIS</div>
+  <div class="section-heading"><h2>Reconciliation,<br><span class="muted">with analytical depth.</span></h2><p>Jupyter Notebook workflows that turn detailed site-level records into structured analysis for validation and management review.</p></div>
+  <div class="python-layout">
+    <div class="python-copy"><span class="code-label">PYTHON · PANDAS · JUPYTER NOTEBOOK</span><h3>From raw workbook<br>to useful insight.</h3><p>I use Python to clean reconciliation data, compare PO and billing values with site expenses, understand cost distribution and identify site-level profitability patterns.</p>
+      <ul><li>Excel data loading, cleaning and standardisation</li><li>Site-wise PO, billing and expense comparison</li><li>Expense-head distribution and percentage heatmaps</li><li>Profit / loss margin analysis and status classification</li><li>Pareto analysis to identify high-impact cost heads</li></ul>
+      <div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Jupyter</span></div>
+    </div>
+    <div class="analysis-preview">
+      <div class="notebook-head"><span>site_reconciliation_analysis.ipynb</span><span>PYTHON 3</span></div>
+      <div class="code-window"><span class="ln">01</span><code>import pandas as pd</code><span class="ln">02</span><code>df = pd.read_excel("reconciliation.xlsx")</code><span class="ln">03</span><code>df.columns = df.columns.str.strip()</code><span class="ln">04</span><code>site_summary = df.groupby("Site")["Amount"].sum()</code></div>
+      <div class="analysis-mini"><div><small>SITE COST MIX</small><div class="heatmap"><i>12</i><i>24</i><i>18</i><i>36</i><i>8</i><i>42</i><i>16</i><i>28</i><i>20</i><i>10</i><i>34</i><i>22</i></div></div><div class="analysis-kpis"><span><b>01</b> Validate</span><span><b>02</b> Reconcile</span><span><b>03</b> Analyse</span><span><b>04</b> Report</span></div></div>
+      <div class="notebook-foot"><span>✓ DATA VALIDATION</span><span>✓ SITE ANALYSIS</span><span>✓ VISUAL REPORTING</span></div>
+    </div>
+  </div>
+</section>
 
-    <section class="section about-section" id="about">
-      <div class="section-label reveal"><span>01</span> / ABOUT ME</div>
-      <div class="about-layout">
-        <div class="section-heading reveal"><p class="eyebrow">THE BIG PICTURE</p><h2>Good reporting<br>is more than <em>numbers.</em></h2></div>
-        <div class="about-copy reveal">
-          <p class="lead">It is about connecting the dots between departments, understanding what is changing, and helping decision-makers act with confidence.</p>
-          <p>I work across finance and operations, translating day-to-day business information into structured MIS reports, interactive Power BI dashboards and focused analysis. My work brings together information from Accounts, HR, Purchase, Billing, Stores, Planning, Tendering and site operations.</p>
-          <p>I also coordinate ERP data processes with teams at the head office and project sites—helping improve the quality, consistency and usability of business information.</p>
-          <div class="about-tags"><span>Finance Analytics</span><span>Operational MIS</span><span>ERP Coordination</span><span>Decision Support</span></div>
-        </div>
-      </div>
-      <div class="metric-grid reveal">
-        <div class="metric"><strong data-count="15">0</strong><span>Dashboards & reporting views*</span></div>
-        <div class="metric"><strong data-count="9">0</strong><span>Departments connected in MIS</span></div>
-        <div class="metric"><strong data-count="40" suffix="%">0</strong><span>Reporting time reduction*</span></div>
-        <div class="metric"><strong>360°</strong><span>Business performance view</span></div>
-      </div>
-      <p class="fineprint">*Experience metrics stated in the supplied resume. Department coverage reflects the shared cross-functional MIS examples.</p>
-    </section>
+<section class="section erp-section" id="erp">
+  <div class="section-kicker">05 / ERP COORDINATION</div>
+  <div class="section-heading"><h2>Making ERP work<br><span class="muted">for the business.</span></h2><p>ERP is only as useful as the data and workflows behind it. I coordinate across users, departments, site teams and support teams to keep information structured.</p></div>
+  <div class="erp-grid">
+    <article><b>01</b><h3>Master Data Management</h3><p>Data creation, validation and consistency across ERP modules.</p></article>
+    <article><b>02</b><h3>Department Coordination</h3><p>HR, Accounts, Purchase, Stores, Billing and site-level user support.</p></article>
+    <article><b>03</b><h3>Workflow Follow-up</h3><p>Tracking PO, GRN, MRN, stock and work-order process issues.</p></article>
+    <article><b>04</b><h3>Reporting & Adoption</h3><p>Improving input quality and translating ERP outputs into useful MIS.</p></article>
+  </div>
+</section>
 
-    <section class="section expertise-section" id="expertise">
-      <div class="section-label reveal"><span>02</span> / WHAT I DO</div>
-      <div class="section-heading reveal"><p class="eyebrow">CAPABILITIES</p><h2>From scattered data<br>to <em>one clear view.</em></h2><p class="section-intro">A practical blend of analytics, reporting and coordination—built around how businesses actually operate.</p></div>
-      <div class="capability-grid">
-        <article class="cap-card reveal"><div class="cap-number">01</div><div class="cap-icon">▥</div><h3>Management Dashboards</h3><p>Executive views that bring financial and operational KPIs together for faster reviews and better visibility.</p><div class="chips"><span>Power BI</span><span>DAX</span><span>Data Modelling</span></div></article>
-        <article class="cap-card reveal"><div class="cap-number">02</div><div class="cap-icon">₹</div><h3>Finance & Performance Analysis</h3><p>Revenue, purchase, direct and indirect expenses, gross profit, net profit, cash flow and variance analysis.</p><div class="chips"><span>Financial MIS</span><span>Variance</span><span>Profitability</span></div></article>
-        <article class="cap-card reveal"><div class="cap-number">03</div><div class="cap-icon">⌘</div><h3>Departmental MIS Integration</h3><p>Consolidating HR, Accounts, Purchase, Billing, Stores and project data into a unified reporting structure.</p><div class="chips"><span>Excel</span><span>Power Query</span><span>Process Design</span></div></article>
-        <article class="cap-card reveal"><div class="cap-number">04</div><div class="cap-icon">⌁</div><h3>ERP Coordination</h3><p>Coordinating master-data creation, validating inputs, supporting ERP workflows and following up on process issues.</p><div class="chips"><span>ERP Operations</span><span>MDM</span><span>Newton ERP</span></div></article>
-        <article class="cap-card reveal"><div class="cap-number">05</div><div class="cap-icon">⌗</div><h3>Python-Based Analysis</h3><p>Cleaning, reconciling and analysing large operational workbooks with repeatable notebook workflows.</p><div class="chips"><span>Python</span><span>Pandas</span><span>Jupyter</span></div></article>
-        <article class="cap-card reveal"><div class="cap-number">06</div><div class="cap-icon">◎</div><h3>Business Reporting Support</h3><p>Monthly MIS, management summaries, KPI definitions and clear reporting routines for cross-functional teams.</p><div class="chips"><span>MIS</span><span>KPI Design</span><span>Stakeholder Coordination</span></div></article>
-      </div>
-    </section>
+<section class="section experience" id="experience">
+  <div class="section-kicker">06 / EXPERIENCE</div>
+  <div class="section-heading"><h2>Professional<br><span class="muted">experience.</span></h2><p>My career experience in business analytics, financial reporting, research and operational coordination.</p></div>
+  <div class="timeline">
+    <article><time>OCT 2024 — PRESENT</time><div><h3>Data Analyst – Finance & Operations</h3><b>Bhagirath Narayan Constructions Pvt. Ltd.</b><p>Developing cross-functional MIS and Power BI dashboards, analysing site reconciliations and financial performance, coordinating ERP data processes, and supporting management reporting.</p></div></article>
+    <article><time>JUN 2024 — SEP 2024</time><div><h3>Research Analyst Intern</h3><b>SMARTSA Tech Pvt. Ltd.</b><p>Supported research and data analysis through data preparation, exploration and interpretation.</p></div></article>
+  </div>
+</section>
 
-    <section class="section dashboard-section" id="work">
-      <div class="section-label reveal"><span>03</span> / SELECTED WORK</div>
-      <div class="dashboard-intro reveal"><div><p class="eyebrow">INTERACTIVE BUSINESS VIEW</p><h2>A business, seen<br>from <em>every angle.</em></h2></div><p>Inspired by the cross-department dashboards and monthly management MIS you shared. Explore a recreated demo using illustrative figures—not company records or screenshots.</p></div>
-      <div class="dashboard-shell reveal">
-        <div class="dash-top"><div class="dash-brand"><span class="dash-mark">GB</span><div><b>BUSINESS PULSE</b><small>Illustrative management dashboard</small></div></div><div class="dash-controls"><label for="periodSelect">Period</label><select id="periodSelect"><option value="oct">October</option><option value="nov">November</option><option value="dec">December</option></select><span class="live-label"><i></i> DEMO DATA</span></div></div>
-        <div class="dash-kpis">
-          <div class="dash-kpi"><span>REVENUE</span><b id="kpiRevenue">₹ 8.4 Cr</b><small class="up">↑ 8.2% vs previous period</small></div>
-          <div class="dash-kpi"><span>OPERATING COST</span><b id="kpiCost">₹ 5.9 Cr</b><small>Direct + indirect expense</small></div>
-          <div class="dash-kpi"><span>GROSS MARGIN</span><b id="kpiMargin">29.8%</b><small class="up">↑ 2.4 pts</small></div>
-          <div class="dash-kpi"><span>ACTIVE PROJECTS</span><b id="kpiProjects">24</b><small>Across operating sites</small></div>
-        </div>
-        <div class="dash-main">
-          <div class="chart-panel"><div class="panel-head"><div><b>Financial performance</b><small>Revenue, purchase and expenses · ₹ Cr</small></div><span class="panel-menu">•••</span></div><div class="chart-legend"><span><i class="legend-blue"></i>Revenue</span><span><i class="legend-violet"></i>Purchase</span><span><i class="legend-orange"></i>Expenses</span></div><div class="chart-area"><div class="y-labels"><span>10</span><span>7.5</span><span>5</span><span>2.5</span><span>0</span></div><svg id="financeChart" viewBox="0 0 600 220" role="img" aria-label="Illustrative monthly financial trend"></svg></div><div class="x-labels"><span>APR</span><span>MAY</span><span>JUN</span><span>JUL</span><span>AUG</span><span>SEP</span><span>OCT</span></div></div>
-          <div class="chart-panel mix-panel"><div class="panel-head"><div><b>Department contribution</b><small>Share of tracked spend</small></div></div><div class="donut-wrap"><div class="donut" id="departmentDonut"><div><b>100%</b><small>Allocation</small></div></div></div><div class="donut-legend" id="donutLegend"></div></div>
-        </div>
-        <div class="dash-bottom">
-          <div class="chart-panel"><div class="panel-head"><div><b>Department performance</b><small>Coverage across the MIS ecosystem</small></div></div><div class="dept-bars" id="deptBars"></div></div>
-          <div class="insight-panel"><span class="insight-tag">MANAGEMENT NOTE</span><h3>One connected view.<br><em>Clearer priorities.</em></h3><p>Bring finance, people, procurement, billing and site operations into one review rhythm—then focus attention on exceptions and movement.</p><div class="insight-foot">DEMO NARRATIVE · NOT ACTUAL BUSINESS FINDINGS</div></div>
-        </div>
-      </div>
-      <div class="project-grid">
-        <article class="project-card reveal"><div class="project-top"><span>POWER BI / EXECUTIVE MIS</span><span>01</span></div><div class="project-visual visual-exec"><div class="mini-kpis"><i></i><i></i><i></i></div><div class="mini-chart"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="mini-donut"></div></div><h3>Centralised Management MIS</h3><p>A single management view combining departmental KPIs from HR, Accounts, Purchase, Billing, Stores, Planning and Tendering.</p><div class="chips"><span>Power BI</span><span>Excel</span><span>Management Reporting</span></div></article>
-        <article class="project-card reveal"><div class="project-top"><span>FINANCE / POWER BI</span><span>02</span></div><div class="project-visual visual-finance"><div class="fin-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="fin-line"></div></div><h3>Financial Performance Dashboard</h3><p>Monthly tracking of revenue, purchase, direct and indirect expenses, gross profit and net profit with company-level comparison.</p><div class="chips"><span>DAX</span><span>Power BI</span><span>Financial Analysis</span></div></article>
-        <article class="project-card reveal"><div class="project-top"><span>OPERATIONS / POWER BI</span><span>03</span></div><div class="project-visual visual-ops"><div class="ops-grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><h3>Site-wise Cost & Profitability</h3><p>Site-level PO, billing and expense comparisons, cost-head distribution, margin analysis and exception identification.</p><div class="chips"><span>Python</span><span>Power BI</span><span>Cost Analysis</span></div></article>
-        <article class="project-card reveal"><div class="project-top"><span>SUPPLY CHAIN / POWER BI</span><span>04</span></div><div class="project-visual visual-store"><div class="store-bars"><i></i><i></i><i></i><i></i><i></i></div><div class="store-pie"></div></div><h3>Purchase & Store Analytics</h3><p>PO status, MRN completion, pending transactions, material consumption, stock valuation and high-value inventory visibility.</p><div class="chips"><span>Power BI</span><span>Inventory MIS</span><span>Procurement</span></div></article>
-        <article class="project-card reveal"><div class="project-top"><span>PEOPLE ANALYTICS / POWER BI</span><span>05</span></div><div class="project-visual visual-people"><div class="people-donut"></div><div class="people-bars"><i></i><i></i><i></i><i></i></div></div><h3>HR & Payroll Dashboard</h3><p>Headcount, entity-wise CTC, department payroll cost, site-wise salary distribution and payroll-to-sales indicators.</p><div class="chips"><span>Power BI</span><span>HR MIS</span><span>Payroll Analysis</span></div></article>
-        <article class="project-card reveal"><div class="project-top"><span>PROJECT CONTROL / POWER BI</span><span>06</span></div><div class="project-visual visual-plan"><div class="plan-track"><i></i><i></i><i></i><i></i><i></i></div><div class="plan-dots"><b></b><b></b><b></b><b></b></div></div><h3>Planning & Tendering Overview</h3><p>Planned vs actual project progress, progress gap, tender pipeline status and project-level ownership visibility.</p><div class="chips"><span>Power BI</span><span>Project Tracking</span><span>KPI Monitoring</span></div></article>
-      </div>
-    </section>
+<section class="section education" id="education">
+  <div class="section-kicker">07 / EDUCATION</div>
+  <div class="section-heading"><h2>Academic<br><span class="muted">foundation.</span></h2><p>Education that built my foundation in statistics, analytical thinking and applied data science.</p></div>
+  <div class="timeline education-timeline">
+    <article><time>2022 — 2024</time><div><h3>M.Sc. Applied Statistics with Data Science</h3><b>MIT ADT University, Pune</b><p>Statistical analysis, data science methods and applied analytical projects.</p></div></article>
+    <article><time>2019 — 2022</time><div><h3>Bachelor's in Statistics</h3><b>Tuljaram Chaturchand College, Baramati</b><p>Foundation in statistical thinking, quantitative methods and data interpretation.</p></div></article>
+  </div>
+  <div class="skill-band"><div><small>BI & VISUALISATION</small><b>Power BI · DAX · Power Query · Tableau</b></div><div><small>DATA & PROGRAMMING</small><b>Python · Pandas · NumPy · R · SQL</b></div><div><small>BUSINESS ANALYSIS</small><b>MIS · P&L · Cash Flow · Variance · KPI</b></div><div><small>PRODUCTIVITY & ERP</small><b>Excel · VBA · Microsoft 365 · ERP · MDM</b></div></div>
+</section>
 
-    <section class="section python-section" id="reconciliation">
-      <div class="section-label reveal"><span>04</span> / PYTHON ANALYSIS</div>
-      <div class="python-layout">
-        <div class="python-copy reveal"><p class="eyebrow">JUPYTER NOTEBOOK · PANDAS</p><h2>Reconciliation,<br>with <em>analytical depth.</em></h2><p class="lead">Beyond dashboards, I use Python to clean, validate and investigate site reconciliation data—turning large Excel workbooks into structured analysis for review.</p>
-          <ul class="check-list"><li>Excel data loading, cleaning and standardisation</li><li>Site-wise PO, billing and expense comparison</li><li>Expense-head distribution and percentage heatmaps</li><li>Profit / loss margin analysis and status classification</li><li>Pareto analysis to identify high-impact cost heads</li><li>Management-ready charts and reconciliation summaries</li></ul>
-          <div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Jupyter Notebook</span></div>
-        </div>
-        <div class="notebook reveal">
-          <div class="notebook-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>site_reconciliation_analysis.ipynb</span><span class="nb-status">Python 3</span></div>
-          <div class="code-cell"><span class="cell-no">In&nbsp;[1]</span><code><b>import</b> pandas <b>as</b> pd<br><b>import</b> matplotlib.pyplot <b>as</b> plt<br><br>df = pd.read_excel(<em>"reconciliation.xlsx"</em>)<br>df.columns = df.columns.str.strip()</code></div>
-          <div class="output-label">OUTPUT PREVIEW · ILLUSTRATIVE</div>
-          <div class="heatmap" id="heatmap"></div>
-          <div class="notebook-foot"><span>✓ Data validation</span><span>✓ Site-level analysis</span><span>✓ Visual reporting</span></div>
-        </div>
-      </div>
-      <div class="recon-flow reveal"><div><b>01</b><span>Load & clean</span></div><i>→</i><div><b>02</b><span>Reconcile</span></div><i>→</i><div><b>03</b><span>Analyse</span></div><i>→</i><div><b>04</b><span>Report insights</span></div></div>
-    </section>
-
-    <section class="section erp-section">
-      <div class="section-label reveal"><span>05</span> / ERP COORDINATION</div>
-      <div class="erp-layout">
-        <div class="section-heading reveal"><p class="eyebrow">PEOPLE + PROCESS + SYSTEMS</p><h2>Making ERP work<br>for the <em>business.</em></h2></div>
-        <div class="erp-copy reveal"><p>ERP is only as useful as the data and workflows behind it. I coordinate with department users, site teams and ERP support to keep information structured and business processes moving.</p><div class="erp-list"><div><span>01</span><b>Master Data Management</b><small>Data creation, validation and consistency across ERP modules.</small></div><div><span>02</span><b>Department Coordination</b><small>HR, Accounts, Purchase, Stores, Billing and site-level user support.</small></div><div><span>03</span><b>Workflow Follow-up</b><small>Tracking PO, GRN, MRN, stock and work-order process issues.</small></div><div><span>04</span><b>Reporting & Adoption</b><small>Improving input quality and translating ERP outputs into MIS.</small></div></div></div>
-      </div>
-    </section>
-
-    <section class="section journey-section" id="journey">
-      <div class="section-label reveal"><span>06</span> / EXPERIENCE & EDUCATION</div>
-      <div class="journey-grid">
-        <div class="section-heading reveal"><p class="eyebrow">THE JOURNEY</p><h2>Built on data.<br>Driven by <em>curiosity.</em></h2></div>
-        <div class="timeline reveal">
-          <div class="timeline-item"><span class="timeline-date">OCT 2024 — PRESENT</span><h3>Data Analyst – Finance & Operations</h3><h4>Bhagirath Narayan Constructions Pvt. Ltd.</h4><p>Developing cross-functional MIS and Power BI dashboards, analysing site reconciliations and financial performance, coordinating ERP data processes, and supporting management reporting.</p></div>
-          <div class="timeline-item"><span class="timeline-date">JUN 2024 — SEP 2024</span><h3>Research Analyst Intern</h3><h4>SMARTSA Tech Pvt. Ltd.</h4><p>Applied analytical methods to research and data tasks, supporting data preparation, exploration and interpretation.</p></div>
-          <div class="timeline-item"><span class="timeline-date">2022 — 2024</span><h3>M.Sc. Applied Statistics with Data Science</h3><h4>MIT ADT University, Pune</h4><p>Statistical analysis, data science methods and applied analytical projects.</p></div>
-          <div class="timeline-item"><span class="timeline-date">2019 — 2022</span><h3>Bachelor's in Statistics</h3><h4>Tuljaram Chaturchand College, Baramati</h4><p>Foundation in statistical thinking, quantitative methods and data interpretation.</p></div>
-        </div>
-      </div>
-      <div class="skills-band reveal"><div><span>BI & VISUALISATION</span><b>Power BI · DAX · Power Query · Tableau</b></div><div><span>DATA & PROGRAMMING</span><b>Python · Pandas · NumPy · R · SQL</b></div><div><span>BUSINESS ANALYSIS</span><b>MIS · P&L · Cash Flow · Variance · KPI</b></div><div><span>PRODUCTIVITY & ERP</span><b>Excel · VBA · Microsoft 365 · ERP · MDM</b></div></div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="contact-orb"></div><div class="section-label reveal"><span>07</span> / CONTACT</div>
-      <div class="contact-content reveal"><p class="eyebrow">HAVE A BUSINESS QUESTION?</p><h2>Let's make your<br>data <em>work harder.</em></h2><p>Whether you're building a reporting system, improving management visibility or looking for a data analyst—let's talk.</p><a class="btn btn-primary big-btn" href="mailto:gauravbhoiteb@gmail.com?subject=Let's%20connect%20-%20Data%20Analytics">Start a conversation ↗</a>
-        <div class="contact-links"><a href="mailto:gauravbhoiteb@gmail.com"><small>EMAIL</small>gauravbhoiteb@gmail.com ↗</a><a href="tel:+918830946303"><small>PHONE</small>+91 88309 46303 ↗</a><a href="https://www.linkedin.com/in/gaurav-bhoite-8a20b5250/" target="_blank" rel="noreferrer"><small>LINKEDIN</small>Connect professionally ↗</a><a href="https://github.com/gauravbhoite2708" target="_blank" rel="noreferrer"><small>GITHUB</small>Explore repositories ↗</a></div>
-      </div>
-      <footer><a class="brand" href="#home"><span class="brand-mark">GB</span><span>GAURAV<span class="brand-muted">.BHOITE</span></span></a><span>© <span id="year"></span> Gaurav Bhoite · Built around business clarity.</span><a href="#home">BACK TO TOP ↑</a></footer>
-    </section>
-  </main>
-  <script src="script.js"></script>
+<section class="contact-section" id="contact">
+  <div class="section-kicker">08 / LET'S CONNECT</div>
+  <div class="contact-grid"><div><h2>Let's make your<br>data work <em>harder.</em></h2><p>Whether you're building a reporting system, improving management visibility or looking for a data analyst—let's talk.</p><a class="button primary" href="mailto:gauravbhoiteb@gmail.com">Start a conversation ↗</a></div>
+  <div class="contact-details"><a href="mailto:gauravbhoiteb@gmail.com"><small>EMAIL</small><b>gauravbhoiteb@gmail.com ↗</b></a><a href="tel:+918830946303"><small>PHONE</small><b>+91 88309 46303 ↗</b></a><a href="https://www.linkedin.com/in/gaurav-bhoite-8a20b5250/" target="_blank"><small>LINKEDIN</small><b>Connect professionally ↗</b></a><a href="https://github.com/gauravbhoite2708" target="_blank"><small>GITHUB</small><b>Explore repositories ↗</b></a><a href="assets/Gaurav-Bhoite-Resume.pdf" target="_blank"><small>RESUME</small><b>View / download PDF ↗</b></a></div></div>
+</section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">GB</span><span>GAURAV BHOITE</span></a><span>© <span id="year"></span> Gaurav Bhoite · Built around business clarity.</span><a href="#home">BACK TO TOP ↑</a></footer>
+<script src="script.js"></script>
 </body>
 </html>
