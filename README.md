@@ -9,3 +9,6 @@ This revision makes only the requested changes:
 
 
 Latest refinements: profile image uses a JPEG with a WebP fallback; Experience/Education date labels are slightly larger; Education dates use the requested month-year format. When publishing, upload `index.html`, `styles.css`, `script.js`, and the complete `assets` folder together to the repository root.
+
+
+PROFILE IMAGE PUBLISHING FIX: The two profile images are embedded directly in index.html as JPEG data, so GitHub Pages does not need to resolve a separate image path. Upload index.html and the rest of the site files to the repository root. Keep the assets folder for the resume and any other assets.
