@@ -56,3 +56,35 @@
 /* Requested refinement: slightly larger date labels in Experience and Education only. */
 .timeline time{font-size:12px;line-height:1.6}
 @media(max-width:700px){.timeline time{font-size:11px}}
+
+/* Career direction section: uses the existing navy, lime and card visual language. */
+.career-track{border-top:1px solid #253144}
+.career-intro{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding:25px;border:1px solid #344154;background:#101b2b;margin-bottom:18px}
+.career-intro h3{font:600 22px Manrope;margin:9px 0}
+.career-intro p{max-width:760px;color:#aeb9c8;font-size:14px;line-height:1.85;margin:0}
+.career-flow{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px;color:#b9f36c;font:9px "DM Mono",monospace;letter-spacing:.07em;max-width:330px}
+.career-flow i{font-style:normal;color:#718096}
+.module-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.module-card{padding:23px;border:1px solid #2b394c;background:#101a29;min-width:0;transition:border-color .2s,transform .2s}
+.module-card:hover{border-color:#829e59;transform:translateY(-3px)}
+.module-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.module-top>b{font:11px "DM Mono";color:#b9f36c}
+.module-top>span{font:8px "DM Mono";letter-spacing:.08em;color:#9eacbc;text-align:right}
+.module-card h3{font:600 19px Manrope;margin:18px 0 12px}
+.module-card p,.module-card li{font-size:13px;line-height:1.75;color:#aeb9c8}
+.module-card p{margin:8px 0}
+.module-card p strong{color:#dce4ed}
+.module-card ul{padding-left:18px;margin:5px 0 14px}
+.module-card li{padding:2px 0}
+.module-card details{border-top:1px solid #2b394c;border-bottom:1px solid #2b394c;padding:11px 0;margin-top:12px}
+.module-card summary{cursor:pointer;color:#b9f36c;font:10px "DM Mono";letter-spacing:.04em;list-style:none}
+.module-card summary::-webkit-details-marker{display:none}
+.module-card summary:after{content:"+";float:right;font-size:15px;line-height:10px}
+.module-card details[open] summary:after{content:"−"}
+.module-card details p{margin:10px 0 2px;color:#9eacbc;font-size:12px}
+.module-card .chips{margin-top:14px}
+.career-note{margin-top:16px;padding:18px 21px;border-left:2px solid #b9f36c;background:#101b2b}
+.career-note b{font:11px "DM Mono";letter-spacing:.08em;color:#b9f36c}
+.career-note p{font-size:13px;color:#aeb9c8;line-height:1.8;margin:7px 0 0}
+@media(max-width:1000px){.career-intro{grid-template-columns:1fr}.career-flow{justify-content:flex-start;max-width:none}}
+@media(max-width:700px){.module-grid{grid-template-columns:1fr}.module-card{padding:19px}.career-intro{padding:19px}.career-flow{gap:6px;font-size:8px}.module-card h3{font-size:18px}}
