@@ -12,3 +12,6 @@ Latest refinements: profile image uses a JPEG with a WebP fallback; Experience/E
 
 
 PROFILE IMAGE PUBLISHING FIX: The two profile images are embedded directly in index.html as JPEG data, so GitHub Pages does not need to resolve a separate image path. Upload index.html and the rest of the site files to the repository root. Keep the assets folder for the resume and any other assets.
+
+
+Portfolio content update: Sections 02–04 have been shortened and redesigned with concise service positioning, illustrative business visualizations, and an eight-module decision-support roadmap. The hero and About section were preserved.
